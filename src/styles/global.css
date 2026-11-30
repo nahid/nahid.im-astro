@@ -17,6 +17,9 @@ html {
 	-webkit-font-smoothing: antialiased;
 	/* The design is paper-only; stop UA dark mode from inverting form controls. */
 	color-scheme: light;
+	/* Keep the centered .sheet from jumping sideways when a short page
+	   (Contact) has no scrollbar and a tall page (Diaries) does. */
+	scrollbar-gutter: stable;
 }
 
 body {
